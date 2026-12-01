@@ -326,13 +326,14 @@
           "url": "https://gyg.me/GrVxXy1w",
           "official": "https://www.getyourguide.com/",
           "affiliate": true,
-          "enabled": true,
-          "desc": "Jet ski, snorkeling, surf lessons and other water activities."
+          "enabled": false,
+          "desc": "Jet ski, snorkeling, surf lessons and other water activities.",
+          "note": "Enlace corto gyg.me pierde la búsqueda (0 resultados): oculto"
         },
         {
           "id": "gygjetski",
           "name": "GetYourGuide",
-          "url": "https://gyg.me/6J1ST6jN",
+          "url": "https://www.getyourguide.com/s/?q=jet+ski&searchSource=3&src=search_bar&partner_id=UJBYZRU&utm_medium=online_publisher&cmp=halkyra-jetski",
           "official": "https://www.getyourguide.com/",
           "affiliate": true,
           "enabled": true,
@@ -341,7 +342,7 @@
         {
           "id": "gygsurf",
           "name": "GetYourGuide",
-          "url": "https://gyg.me/KV83NpRu",
+          "url": "https://www.getyourguide.com/s/?q=surf+lessons&searchSource=3&src=search_bar&partner_id=UJBYZRU&utm_medium=online_publisher&cmp=halkyra-surf",
           "official": "https://www.getyourguide.com/",
           "affiliate": true,
           "enabled": true,
@@ -350,7 +351,7 @@
         {
           "id": "gygdiving",
           "name": "GetYourGuide",
-          "url": "https://gyg.me/0AtMxs4F",
+          "url": "https://www.getyourguide.com/s/?q=scuba+diving&searchSource=3&src=search_bar&partner_id=UJBYZRU&utm_medium=online_publisher&cmp=halkyra-diving",
           "official": "https://www.getyourguide.com/",
           "affiliate": true,
           "enabled": true,
