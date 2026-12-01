@@ -330,6 +330,33 @@
           "desc": "Jet ski, snorkeling, surf lessons and other water activities."
         },
         {
+          "id": "gygjetski",
+          "name": "GetYourGuide",
+          "url": "https://gyg.me/6J1ST6jN",
+          "official": "https://www.getyourguide.com/",
+          "affiliate": true,
+          "enabled": true,
+          "desc": "Jet ski rentals and tours on beaches around the world."
+        },
+        {
+          "id": "gygsurf",
+          "name": "GetYourGuide",
+          "url": "https://gyg.me/KV83NpRu",
+          "official": "https://www.getyourguide.com/",
+          "affiliate": true,
+          "enabled": true,
+          "desc": "Surf lessons for beginners and all levels, around the world."
+        },
+        {
+          "id": "gygdiving",
+          "name": "GetYourGuide",
+          "url": "https://gyg.me/0AtMxs4F",
+          "official": "https://www.getyourguide.com/",
+          "affiliate": true,
+          "enabled": true,
+          "desc": "Scuba diving and snorkeling trips, including first dives for beginners."
+        },
+        {
           "id": "padi",
           "name": "PADI",
           "url": "https://www.padi.com/",
