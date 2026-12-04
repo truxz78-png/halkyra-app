@@ -307,11 +307,19 @@ var ACTIONS={
 };
 function el(tag,cls,txt){var e=document.createElement(tag); if(cls)e.className=cls; if(txt!=null)e.textContent=txt; return e;}
 function noTr(txt){var s=el('span',null,txt); s.setAttribute('translate','no'); return s;}
+/* Países del usuario: zona horaria + idioma del teléfono */
+var HK_TZ={US:['America/New_York','America/Chicago','America/Denver','America/Los_Angeles','America/Phoenix','America/Anchorage','America/Adak','Pacific/Honolulu','America/Detroit','America/Boise','America/Indiana/','America/Kentucky/','America/North_Dakota/','America/Juneau','America/Sitka','America/Nome','America/Menominee'],CA:['America/Toronto','America/Vancouver','America/Edmonton','America/Winnipeg','America/Halifax','America/St_Johns','America/Regina','America/Moncton','America/Whitehorse','America/Yellowknife','America/Iqaluit','America/Glace_Bay','America/Goose_Bay','America/Dawson_Creek','America/Swift_Current','America/Montreal'],GB:['Europe/London'],EG:['Africa/Cairo'],MY:['Asia/Kuala_Lumpur','Asia/Kuching'],SG:['Asia/Singapore']};
+var HK_CC=(function(){var s={},tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'';}catch(e){}
+  Object.keys(HK_TZ).forEach(function(c){HK_TZ[c].forEach(function(z){if(z.slice(-1)==='/'?tz.indexOf(z)===0:tz===z)s[c]=1;});});
+  try{(navigator.languages||[navigator.language||'']).forEach(function(l){var m=/[-_]([A-Za-z]{2})$/.exec(l||'');if(m)s[m[1].toUpperCase()]=1;});}catch(e){}
+  return s;})();
+function hkIn(list){return list.some(function(c){return HK_CC[c];});}
 function buildCards(data){
   data.groups.forEach(function(g){
     var box=document.querySelector('[data-group="'+g.id+'"]'); if(!box) return;
     g.partners.forEach(function(p){
       if(p.enabled===false) return;
+      if(p.countries && !hkIn(p.countries)) return;
       var c=el('div','card');
       var nm=el('div','nm'); nm.appendChild(noTr(p.name)); c.appendChild(nm);
       c.appendChild(el('div','ds',p.desc));

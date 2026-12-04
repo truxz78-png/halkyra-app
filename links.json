@@ -158,6 +158,23 @@
           "desc": "Nile cruises between Luxor and Aswan and tours of Egypt, from an Italian travel agency. Site in Italian."
         },
         {
+          "id": "nilecruise",
+          "name": "Nile Cruise Vacation",
+          "url": "https://fxxag.com/g/i94j249mu725d9b3efc7394a395c56/",
+          "official": "https://www.nilecruisevacation.com/",
+          "affiliate": true,
+          "enabled": true,
+          "countries": [
+            "CA",
+            "EG",
+            "GB",
+            "MY",
+            "SG",
+            "US"
+          ],
+          "desc": "Nile cruises between Luxor and Aswan, plus tours and travel packages in Egypt."
+        },
+        {
           "id": "cruisedirect",
           "name": "CruiseDirect",
           "url": "https://www.cruisedirect.com/",
