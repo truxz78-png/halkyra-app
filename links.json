@@ -155,7 +155,10 @@
           "official": "https://www.viaggioinegitto.com/",
           "affiliate": true,
           "enabled": true,
-          "desc": "Nile cruises between Luxor and Aswan and tours of Egypt, from an Italian travel agency. Site in Italian."
+          "desc": "Nile cruises between Luxor and Aswan and tours of Egypt, from an Italian travel agency. Site in Italian.",
+          "countries": [
+            "IT"
+          ]
         },
         {
           "id": "nilecruise",
