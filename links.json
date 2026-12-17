@@ -179,7 +179,7 @@
         },
         {
           "id": "tr-river",
-          "name": "TourRadar River Cruises",
+          "name": "TourRadar · Rivers",
           "url": "https://www.tourradar.com/f/river-cruise?utm_source=partner-traveller-1480567&utm_medium=ambassador&utm_campaign=halkyra-river",
           "official": "https://www.tourradar.com/f/river-cruise",
           "affiliate": true,
@@ -188,7 +188,7 @@
         },
         {
           "id": "tr-nile",
-          "name": "TourRadar Nile Cruises",
+          "name": "TourRadar · Nile",
           "url": "https://www.tourradar.com/v/river-nile?utm_source=partner-traveller-1480567&utm_medium=ambassador&utm_campaign=halkyra-nile",
           "official": "https://www.tourradar.com/v/river-nile",
           "affiliate": true,
@@ -197,7 +197,7 @@
         },
         {
           "id": "tr-galapagos",
-          "name": "TourRadar Galapagos Cruises",
+          "name": "TourRadar · Galapagos",
           "url": "https://www.tourradar.com/vi/islands-galapagos-islands-ocean-cruise?utm_source=partner-traveller-1480567&utm_medium=ambassador&utm_campaign=halkyra-galapagos",
           "official": "https://www.tourradar.com/vi/islands-galapagos-islands-ocean-cruise",
           "affiliate": true,
@@ -206,7 +206,7 @@
         },
         {
           "id": "tr-antarctica",
-          "name": "TourRadar Antarctica Cruises",
+          "name": "TourRadar · Antarctica",
           "url": "https://www.tourradar.com/f/antarctica?utm_source=partner-traveller-1480567&utm_medium=ambassador&utm_campaign=halkyra-antarctica",
           "official": "https://www.tourradar.com/f/antarctica",
           "affiliate": true,
@@ -215,7 +215,7 @@
         },
         {
           "id": "tr-halong",
-          "name": "TourRadar Ha Long Bay Cruises",
+          "name": "TourRadar · Ha Long Bay",
           "url": "https://www.tourradar.com/v/region-halong-bay?utm_source=partner-traveller-1480567&utm_medium=ambassador&utm_campaign=halkyra-halong",
           "official": "https://www.tourradar.com/v/region-halong-bay",
           "affiliate": true,
@@ -224,7 +224,7 @@
         },
         {
           "id": "tr-rhine",
-          "name": "TourRadar Rhine Cruises",
+          "name": "TourRadar · Rhine",
           "url": "https://www.tourradar.com/v/river-rhine?utm_source=partner-traveller-1480567&utm_medium=ambassador&utm_campaign=halkyra-rhine",
           "official": "https://www.tourradar.com/v/river-rhine",
           "affiliate": true,
