@@ -178,6 +178,60 @@
           "desc": "Nile cruises between Luxor and Aswan, plus tours and travel packages in Egypt."
         },
         {
+          "id": "tr-river",
+          "name": "TourRadar River Cruises",
+          "url": "https://www.tourradar.com/f/river-cruise?utm_source=partner-traveller-1480567&utm_medium=ambassador&utm_campaign=halkyra-river",
+          "official": "https://www.tourradar.com/f/river-cruise",
+          "affiliate": true,
+          "enabled": true,
+          "desc": "River cruises worldwide: Danube, Rhine, Douro, Mekong, Nile and more, with verified traveler reviews."
+        },
+        {
+          "id": "tr-nile",
+          "name": "TourRadar Nile Cruises",
+          "url": "https://www.tourradar.com/v/river-nile?utm_source=partner-traveller-1480567&utm_medium=ambassador&utm_campaign=halkyra-nile",
+          "official": "https://www.tourradar.com/v/river-nile",
+          "affiliate": true,
+          "enabled": true,
+          "desc": "Nile cruises between Luxor and Aswan, many with Cairo, the pyramids and flights included."
+        },
+        {
+          "id": "tr-galapagos",
+          "name": "TourRadar Galapagos Cruises",
+          "url": "https://www.tourradar.com/vi/islands-galapagos-islands-ocean-cruise?utm_source=partner-traveller-1480567&utm_medium=ambassador&utm_campaign=halkyra-galapagos",
+          "official": "https://www.tourradar.com/vi/islands-galapagos-islands-ocean-cruise",
+          "affiliate": true,
+          "enabled": true,
+          "desc": "Small-ship cruises in the Galapagos Islands to see sea lions, tortoises and penguins up close."
+        },
+        {
+          "id": "tr-antarctica",
+          "name": "TourRadar Antarctica Cruises",
+          "url": "https://www.tourradar.com/f/antarctica?utm_source=partner-traveller-1480567&utm_medium=ambassador&utm_campaign=halkyra-antarctica",
+          "official": "https://www.tourradar.com/f/antarctica",
+          "affiliate": true,
+          "enabled": true,
+          "desc": "Expedition cruises to Antarctica from Ushuaia: penguins, whales, icebergs and Zodiac landings."
+        },
+        {
+          "id": "tr-halong",
+          "name": "TourRadar Ha Long Bay Cruises",
+          "url": "https://www.tourradar.com/v/region-halong-bay?utm_source=partner-traveller-1480567&utm_medium=ambassador&utm_campaign=halkyra-halong",
+          "official": "https://www.tourradar.com/v/region-halong-bay",
+          "affiliate": true,
+          "enabled": true,
+          "desc": "Overnight cruises in Ha Long Bay and Lan Ha Bay, Vietnam, among limestone islands and caves."
+        },
+        {
+          "id": "tr-rhine",
+          "name": "TourRadar Rhine Cruises",
+          "url": "https://www.tourradar.com/v/river-rhine?utm_source=partner-traveller-1480567&utm_medium=ambassador&utm_campaign=halkyra-rhine",
+          "official": "https://www.tourradar.com/v/river-rhine",
+          "affiliate": true,
+          "enabled": true,
+          "desc": "Rhine river cruises through the Netherlands, Germany, France and Switzerland, including Christmas markets."
+        },
+        {
           "id": "cruisedirect",
           "name": "CruiseDirect",
           "url": "https://www.cruisedirect.com/",
