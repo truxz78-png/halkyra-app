@@ -421,6 +421,15 @@
       "action": "act_esim",
       "partners": [
         {
+          "id": "gigsky",
+          "name": "GigSky",
+          "url": "https://gigsky.tpx.lu/7t9mdaFn",
+          "official": "https://www.gigsky.com/",
+          "affiliate": true,
+          "enabled": true,
+          "desc": "Stay connected on your cruise: eSIM plans with internet on board the ship, plus plans for ferries, flights and ports worldwide."
+        },
+        {
           "id": "airalo",
           "name": "Airalo",
           "url": "https://airalo.tpx.lu/1ZoNqig8",
@@ -438,15 +447,6 @@
           "enabled": false,
           "desc": "eSIM plans, including plans made for cruises.",
           "note": "Sin enlace de afiliado: oculto hasta tener comisión"
-        },
-        {
-          "id": "gigsky",
-          "name": "GigSky",
-          "url": "https://gigsky.tpx.lu/7t9mdaFn",
-          "official": "https://www.gigsky.com/",
-          "affiliate": true,
-          "enabled": true,
-          "desc": "eSIM plans for ports and some cruise ships."
         },
         {
           "id": "yesim",
