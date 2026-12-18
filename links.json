@@ -232,6 +232,42 @@
           "desc": "Rhine river cruises through the Netherlands, Germany, France and Switzerland, including Christmas markets."
         },
         {
+          "id": "tr-danube",
+          "name": "TourRadar · Danube",
+          "url": "https://www.tourradar.com/v/river-danube?utm_source=partner-traveller-1480567&utm_medium=ambassador&utm_campaign=halkyra-danube",
+          "official": "https://www.tourradar.com/v/river-danube",
+          "affiliate": true,
+          "enabled": true,
+          "desc": "Danube river cruises through Germany, Austria, Slovakia and Hungary, with Vienna and Budapest."
+        },
+        {
+          "id": "tr-mekong",
+          "name": "TourRadar · Mekong",
+          "url": "https://www.tourradar.com/v/river-mekong?utm_source=partner-traveller-1480567&utm_medium=ambassador&utm_campaign=halkyra-mekong",
+          "official": "https://www.tourradar.com/v/river-mekong",
+          "affiliate": true,
+          "enabled": true,
+          "desc": "Mekong river cruises through Vietnam and Cambodia, from the Mekong Delta to Phnom Penh and Angkor."
+        },
+        {
+          "id": "tr-amazon",
+          "name": "TourRadar · Amazon",
+          "url": "https://www.tourradar.com/vi/region-amazon-rainforest-river-cruise?utm_source=partner-traveller-1480567&utm_medium=ambassador&utm_campaign=halkyra-amazon",
+          "official": "https://www.tourradar.com/vi/region-amazon-rainforest-river-cruise",
+          "affiliate": true,
+          "enabled": true,
+          "desc": "Amazon river cruises in Brazil, Peru and Colombia to see pink dolphins, monkeys and the rainforest."
+        },
+        {
+          "id": "tr-croatia",
+          "name": "TourRadar · Croatia",
+          "url": "https://www.tourradar.com/i/croatia-sailing?utm_source=partner-traveller-1480567&utm_medium=ambassador&utm_campaign=halkyra-croatia",
+          "official": "https://www.tourradar.com/i/croatia-sailing",
+          "affiliate": true,
+          "enabled": true,
+          "desc": "Small-boat sailing cruises along the coast of Croatia, island hopping between Split and Dubrovnik."
+        },
+        {
           "id": "cruisedirect",
           "name": "CruiseDirect",
           "url": "https://www.cruisedirect.com/",
