@@ -101,6 +101,22 @@ footer small{display:block;opacity:.8;margin-top:10px}
 .tr-busy{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);background:var(--navy);color:#fff;padding:8px 14px;border-radius:999px;font-size:13px;z-index:40;display:none}
 [dir="rtl"] .secnav{direction:rtl}
 .ports{margin:10px 0 16px}.ports h3{margin:6px 0}.portlink{display:block;background:#fff;border-radius:12px;padding:12px 16px;margin:8px 0;text-decoration:none;color:#0a2a4a;font-weight:700;box-shadow:0 1px 4px rgba(0,0,0,.08)}.portlink span{display:block;font-weight:400;font-size:14px;color:#5b6b7c}
+
+/* zonas-compactas */
+.grid{gap:10px}
+.card{padding:11px 13px;gap:5px;border-radius:13px}
+.card .nm{font-size:15.5px}
+.card .ds{font-size:13.5px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.btn{padding:8px 12px;font-size:14.5px;border-radius:10px}
+.card .ops{font-size:11px;margin-top:-2px}
+.ztip{margin:4px 0 10px;font-size:14px}
+.zone{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:10px;overflow:hidden}
+.zone summary{cursor:pointer;padding:13px 16px;font-weight:800;color:var(--navy);list-style:none;display:flex;align-items:center;gap:8px}
+.zone summary::-webkit-details-marker{display:none}
+.zone summary::after{content:"+";color:var(--ocean);font-size:22px;line-height:1;margin-left:auto}
+.zone[open] summary::after{content:"–"}
+.zone .zc{background:var(--sea);color:#06263f;border-radius:999px;font-size:12px;padding:1px 8px;font-weight:800}
+.zone .grid{padding:0 12px 12px}
 </style>
 </head>
 <body>
@@ -147,6 +163,13 @@ footer small{display:block;opacity:.8;margin-top:10px}
       <p>We are adding cruise lines and cruise agencies from around the world. Meanwhile, plan your trip with our free guides.</p>
       <div class="soonbtns"><a class="sbtn" href="#regions">Explore cruise regions</a><a class="sbtn" href="#guides">Read our cruise guides</a></div>
     </div>
+    <p class="intro ztip">Tap a region to see its cruises.</p>
+    <details class="zone"><summary><span translate="no">🌍</span><span>Worldwide and river cruises</span><span class="zc" translate="no"></span></summary><div class="grid" data-zone="worldwide"></div></details>
+    <details class="zone"><summary><span translate="no">🏰</span><span>Europe: Rhine, Danube and Croatia</span><span class="zc" translate="no"></span></summary><div class="grid" data-zone="europe"></div></details>
+    <details class="zone"><summary><span translate="no">🐪</span><span>Egypt and the Nile</span><span class="zc" translate="no"></span></summary><div class="grid" data-zone="egypt"></div></details>
+    <details class="zone"><summary><span translate="no">⛩️</span><span>Asia: Singapore, Hong Kong, Vietnam and more</span><span class="zc" translate="no"></span></summary><div class="grid" data-zone="asia"></div></details>
+    <details class="zone"><summary><span translate="no">🐢</span><span>South America: Galapagos and Amazon</span><span class="zc" translate="no"></span></summary><div class="grid" data-zone="southam"></div></details>
+    <details class="zone"><summary><span translate="no">🐧</span><span>Antarctica</span><span class="zc" translate="no"></span></summary><div class="grid" data-zone="polar"></div></details>
     <h3>Cruise lines</h3>
     <div class="grid" data-group="lines"></div>
     <h3>Compare many cruise lines</h3>
@@ -329,7 +352,7 @@ function buildCards(data){
       a.appendChild(l); a.appendChild(el('span','arr','↗'));
       c.appendChild(a);
       c.appendChild(el('div','ops', g.id==='embassies' ? 'Official website. Opens in a new page.' : 'Opens partner site'));
-      box.appendChild(c);
+      ((p.zone && document.querySelector('.grid[data-zone="'+p.zone+'"]')) || box).appendChild(c);
     });
   });
   // Ocultar grupos vacíos (y su título) y secciones sin ningún socio
@@ -338,7 +361,9 @@ function buildCards(data){
     b.style.display='none';
     var h=b.previousElementSibling; if(h && h.tagName==='H3') h.style.display='none';
   });
-  var anyCruise=[].some.call(document.querySelectorAll('#cruises .grid[data-group]'),function(b){return b.children.length>0;});
+  document.querySelectorAll('details.zone').forEach(function(z){var n=z.querySelectorAll('.card').length; if(!n){z.style.display='none';return;} z.querySelector('.zc').textContent=n;});
+  var anyCruise=document.querySelectorAll('#cruises .card').length>0;
+  var tip=document.querySelector('.ztip'); if(tip && !document.querySelector('#cruises details.zone .card')) tip.style.display='none';
   var soon=document.getElementById('cruiseSoon'); if(soon && anyCruise) soon.style.display='none';
   document.querySelectorAll('section').forEach(function(sec){
     var gs=sec.querySelectorAll('.grid[data-group]'); if(!gs.length) return;

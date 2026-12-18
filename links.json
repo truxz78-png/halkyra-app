@@ -13,7 +13,8 @@
           "official": "https://www.rwcruises.com/",
           "affiliate": true,
           "enabled": true,
-          "desc": "Resorts World Cruises from Singapore and Hong Kong, booked through Klook."
+          "desc": "Resorts World Cruises from Singapore and Hong Kong, booked through Klook.",
+          "zone": "asia"
         },
         {
           "id": "rcsingapore",
@@ -22,7 +23,8 @@
           "official": "https://www.royalcaribbean.com/",
           "affiliate": true,
           "enabled": true,
-          "desc": "Navigator of the Seas cruises from Singapore, booked through Klook."
+          "desc": "Navigator of the Seas cruises from Singapore, booked through Klook.",
+          "zone": "asia"
         },
         {
           "id": "rchongkong",
@@ -31,7 +33,8 @@
           "official": "https://www.royalcaribbean.com/",
           "affiliate": true,
           "enabled": true,
-          "desc": "Spectrum of the Seas cruises from Hong Kong, booked through Klook."
+          "desc": "Spectrum of the Seas cruises from Hong Kong, booked through Klook.",
+          "zone": "asia"
         },
         {
           "id": "startaiwan",
@@ -40,7 +43,8 @@
           "official": "https://www.stardreamcruises.com/",
           "affiliate": true,
           "enabled": true,
-          "desc": "Star Navigator cruises from Keelung, Taiwan, to Japan and Korea, booked through Klook."
+          "desc": "Star Navigator cruises from Keelung, Taiwan, to Japan and Korea, booked through Klook.",
+          "zone": "asia"
         },
         {
           "id": "starvietnam",
@@ -49,7 +53,8 @@
           "official": "https://www.stardreamcruises.com/",
           "affiliate": true,
           "enabled": true,
-          "desc": "Star Voyager cruises from Vietnam, booked through Klook."
+          "desc": "Star Voyager cruises from Vietnam, booked through Klook.",
+          "zone": "asia"
         },
         {
           "id": "royal",
@@ -158,7 +163,8 @@
           "desc": "Nile cruises between Luxor and Aswan and tours of Egypt, from an Italian travel agency. Site in Italian.",
           "countries": [
             "IT"
-          ]
+          ],
+          "zone": "egypt"
         },
         {
           "id": "nilecruise",
@@ -175,7 +181,8 @@
             "SG",
             "US"
           ],
-          "desc": "Nile cruises between Luxor and Aswan, plus tours and travel packages in Egypt."
+          "desc": "Nile cruises between Luxor and Aswan, plus tours and travel packages in Egypt.",
+          "zone": "egypt"
         },
         {
           "id": "tr-river",
@@ -184,7 +191,8 @@
           "official": "https://www.tourradar.com/f/river-cruise",
           "affiliate": true,
           "enabled": true,
-          "desc": "River cruises worldwide: Danube, Rhine, Douro, Mekong, Nile and more, with verified traveler reviews."
+          "desc": "River cruises worldwide: Danube, Rhine, Douro, Mekong, Nile and more, with verified traveler reviews.",
+          "zone": "worldwide"
         },
         {
           "id": "tr-nile",
@@ -193,7 +201,8 @@
           "official": "https://www.tourradar.com/v/river-nile",
           "affiliate": true,
           "enabled": true,
-          "desc": "Nile cruises between Luxor and Aswan, many with Cairo, the pyramids and flights included."
+          "desc": "Nile cruises between Luxor and Aswan, many with Cairo, the pyramids and flights included.",
+          "zone": "egypt"
         },
         {
           "id": "tr-galapagos",
@@ -202,7 +211,8 @@
           "official": "https://www.tourradar.com/vi/islands-galapagos-islands-ocean-cruise",
           "affiliate": true,
           "enabled": true,
-          "desc": "Small-ship cruises in the Galapagos Islands to see sea lions, tortoises and penguins up close."
+          "desc": "Small-ship cruises in the Galapagos Islands to see sea lions, tortoises and penguins up close.",
+          "zone": "southam"
         },
         {
           "id": "tr-antarctica",
@@ -211,7 +221,8 @@
           "official": "https://www.tourradar.com/f/antarctica",
           "affiliate": true,
           "enabled": true,
-          "desc": "Expedition cruises to Antarctica from Ushuaia: penguins, whales, icebergs and Zodiac landings."
+          "desc": "Expedition cruises to Antarctica from Ushuaia: penguins, whales, icebergs and Zodiac landings.",
+          "zone": "polar"
         },
         {
           "id": "tr-halong",
@@ -220,7 +231,8 @@
           "official": "https://www.tourradar.com/v/region-halong-bay",
           "affiliate": true,
           "enabled": true,
-          "desc": "Overnight cruises in Ha Long Bay and Lan Ha Bay, Vietnam, among limestone islands and caves."
+          "desc": "Overnight cruises in Ha Long Bay and Lan Ha Bay, Vietnam, among limestone islands and caves.",
+          "zone": "asia"
         },
         {
           "id": "tr-rhine",
@@ -229,7 +241,8 @@
           "official": "https://www.tourradar.com/v/river-rhine",
           "affiliate": true,
           "enabled": true,
-          "desc": "Rhine river cruises through the Netherlands, Germany, France and Switzerland, including Christmas markets."
+          "desc": "Rhine river cruises through the Netherlands, Germany, France and Switzerland, including Christmas markets.",
+          "zone": "europe"
         },
         {
           "id": "tr-danube",
@@ -238,7 +251,8 @@
           "official": "https://www.tourradar.com/v/river-danube",
           "affiliate": true,
           "enabled": true,
-          "desc": "Danube river cruises through Germany, Austria, Slovakia and Hungary, with Vienna and Budapest."
+          "desc": "Danube river cruises through Germany, Austria, Slovakia and Hungary, with Vienna and Budapest.",
+          "zone": "europe"
         },
         {
           "id": "tr-mekong",
@@ -247,7 +261,8 @@
           "official": "https://www.tourradar.com/v/river-mekong",
           "affiliate": true,
           "enabled": true,
-          "desc": "Mekong river cruises through Vietnam and Cambodia, from the Mekong Delta to Phnom Penh and Angkor."
+          "desc": "Mekong river cruises through Vietnam and Cambodia, from the Mekong Delta to Phnom Penh and Angkor.",
+          "zone": "asia"
         },
         {
           "id": "tr-amazon",
@@ -256,7 +271,8 @@
           "official": "https://www.tourradar.com/vi/region-amazon-rainforest-river-cruise",
           "affiliate": true,
           "enabled": true,
-          "desc": "Amazon river cruises in Brazil, Peru and Colombia to see pink dolphins, monkeys and the rainforest."
+          "desc": "Amazon river cruises in Brazil, Peru and Colombia to see pink dolphins, monkeys and the rainforest.",
+          "zone": "southam"
         },
         {
           "id": "tr-croatia",
@@ -265,7 +281,8 @@
           "official": "https://www.tourradar.com/i/croatia-sailing",
           "affiliate": true,
           "enabled": true,
-          "desc": "Small-boat sailing cruises along the coast of Croatia, island hopping between Split and Dubrovnik."
+          "desc": "Small-boat sailing cruises along the coast of Croatia, island hopping between Split and Dubrovnik.",
+          "zone": "europe"
         },
         {
           "id": "cruisedirect",
@@ -304,7 +321,8 @@
           "official": "https://www.expedia.com/Cruises",
           "affiliate": true,
           "enabled": true,
-          "desc": "Search and compare cruises from many cruise lines."
+          "desc": "Search and compare cruises from many cruise lines.",
+          "zone": "worldwide"
         }
       ]
     },
