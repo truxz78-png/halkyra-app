@@ -234,6 +234,7 @@ Gizle
 {b} üzerinde tur bul
 {b} üzerinde keşfet
 
+
 {b} üzerinde planları karşılaştır
 {b} üzerinde eSIM planlarını gör
 Aç
