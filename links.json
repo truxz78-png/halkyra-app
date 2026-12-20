@@ -398,6 +398,40 @@
       ]
     },
     {
+      "id": "transfers",
+      "section": "excursions",
+      "action": "act_transfer",
+      "partners": [
+        {
+          "id": "kiwitaxi",
+          "name": "Kiwitaxi",
+          "url": "https://kiwitaxi.tpx.lu/YKByFbBC",
+          "official": "https://kiwitaxi.com/",
+          "affiliate": true,
+          "enabled": true,
+          "desc": "Private transfers booked in advance between the airport, your hotel and the cruise port, at a fixed price."
+        },
+        {
+          "id": "welcomepickups",
+          "name": "Welcome Pickups",
+          "url": "https://tpx.lu/LkCejajR",
+          "official": "https://www.welcomepickups.com/",
+          "affiliate": true,
+          "enabled": true,
+          "desc": "Airport and cruise port pickups with a driver who waits for you with your name, at a fixed price."
+        },
+        {
+          "id": "gettransfer",
+          "name": "GetTransfer",
+          "url": "https://gettransfer.tpx.lu/0imwbqX6",
+          "official": "https://gettransfer.com/",
+          "affiliate": true,
+          "enabled": true,
+          "desc": "Compare offers from local drivers for your ride between the airport, the hotel and the cruise port."
+        }
+      ]
+    },
+    {
       "id": "storage",
       "section": "excursions",
       "action": "act_storage",
