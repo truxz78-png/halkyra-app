@@ -132,6 +132,14 @@ footer small{display:block;opacity:.8;margin-top:10px}
 .hero .btns .cta{padding:9px 16px;font-size:14px;box-shadow:0 4px 12px rgba(255,111,97,.4)}
 .hero .btns .playbtn{padding:7px 14px 7px 8px;font-size:14px;gap:7px;background:rgba(6,30,60,.45)}
 .hero .btns .playbtn .pi{width:20px;height:20px;font-size:10px}
+
+/* iconos-reales */
+.zone summary .zi{width:44px;height:44px;border-radius:10px;object-fit:cover;flex:none;box-shadow:0 1px 4px rgba(0,0,0,.15)}
+.reg .t{display:flex;align-items:center;gap:12px}
+.reg .t .ri{width:52px;height:52px;border-radius:12px;object-fit:cover;flex:none;box-shadow:0 1px 4px rgba(0,0,0,.15)}
+.soon .t .si{width:28px;height:28px;border-radius:7px;vertical-align:middle;margin-right:6px}
+.portlink{position:relative;padding-left:84px;min-height:58px}
+.portlink .pli{position:absolute;left:12px;top:50%;transform:translateY(-50%);width:56px;height:56px;border-radius:12px;object-fit:cover;box-shadow:0 1px 4px rgba(0,0,0,.15)}
 </style>
 </head>
 <body>
@@ -175,17 +183,17 @@ footer small{display:block;opacity:.8;margin-top:10px}
       </details>
     </div>
     <div class="soon" id="cruiseSoon">
-      <div class="t"><span translate="no">🚢</span> Cruise lines are coming soon</div>
+      <div class="t"><img class="si" src="img/icon-192.png" alt="" width="28" height="28"> Cruise lines are coming soon</div>
       <p>We are adding cruise lines and cruise agencies from around the world. Meanwhile, plan your trip with our free guides.</p>
       <div class="soonbtns"><a class="sbtn" href="#regions">Explore cruise regions</a><a class="sbtn" href="#guides">Read our cruise guides</a></div>
     </div>
     <p class="intro ztip">Tap a region to see its cruises.</p>
-    <details class="zone"><summary><span translate="no">🌍</span><span>Worldwide and river cruises</span><span class="zc" translate="no"></span></summary><div class="grid" data-zone="worldwide"></div></details>
-    <details class="zone"><summary><span translate="no">🏰</span><span>Europe: Rhine, Danube and Croatia</span><span class="zc" translate="no"></span></summary><div class="grid" data-zone="europe"></div></details>
-    <details class="zone"><summary><span translate="no">🐪</span><span>Egypt and the Nile</span><span class="zc" translate="no"></span></summary><div class="grid" data-zone="egypt"></div></details>
-    <details class="zone"><summary><span translate="no">⛩️</span><span>Asia: Singapore, Hong Kong, Vietnam and more</span><span class="zc" translate="no"></span></summary><div class="grid" data-zone="asia"></div></details>
-    <details class="zone"><summary><span translate="no">🐢</span><span>South America: Galapagos and Amazon</span><span class="zc" translate="no"></span></summary><div class="grid" data-zone="southam"></div></details>
-    <details class="zone"><summary><span translate="no">🐧</span><span>Antarctica</span><span class="zc" translate="no"></span></summary><div class="grid" data-zone="polar"></div></details>
+    <details class="zone"><summary><img class="zi" src="img/icons/mundo.webp" alt="" width="44" height="44" loading="lazy"><span>Worldwide and river cruises</span><span class="zc" translate="no"></span></summary><div class="grid" data-zone="worldwide"></div></details>
+    <details class="zone"><summary><img class="zi" src="img/icons/europa.webp" alt="" width="44" height="44" loading="lazy"><span>Europe: Rhine, Danube and Croatia</span><span class="zc" translate="no"></span></summary><div class="grid" data-zone="europe"></div></details>
+    <details class="zone"><summary><img class="zi" src="img/icons/egipto.webp" alt="" width="44" height="44" loading="lazy"><span>Egypt and the Nile</span><span class="zc" translate="no"></span></summary><div class="grid" data-zone="egypt"></div></details>
+    <details class="zone"><summary><img class="zi" src="img/icons/asia.webp" alt="" width="44" height="44" loading="lazy"><span>Asia: Singapore, Hong Kong, Vietnam and more</span><span class="zc" translate="no"></span></summary><div class="grid" data-zone="asia"></div></details>
+    <details class="zone"><summary><img class="zi" src="img/icons/sudamerica.webp" alt="" width="44" height="44" loading="lazy"><span>South America: Galapagos and Amazon</span><span class="zc" translate="no"></span></summary><div class="grid" data-zone="southam"></div></details>
+    <details class="zone"><summary><img class="zi" src="img/icons/antartida.webp" alt="" width="44" height="44" loading="lazy"><span>Antarctica</span><span class="zc" translate="no"></span></summary><div class="grid" data-zone="polar"></div></details>
     <h3>Cruise lines</h3>
     <div class="grid" data-group="lines"></div>
     <h3>Compare many cruise lines</h3>
@@ -196,16 +204,16 @@ footer small{display:block;opacity:.8;margin-top:10px}
     <h2>Cruise regions of the world</h2>
     <p class="intro">Every region has its best season. Use this guide to choose where and when to sail.</p>
     <div class="grid">
-      <div class="reg"><div class="t"><span translate="no">🏝️</span> Caribbean and Bahamas</div><div class="s">Best season: December to April</div><p>Beaches, coral reefs and many islands on one trip. The hurricane season runs from June to November.</p></div>
-      <div class="reg"><div class="t"><span translate="no">🏛️</span> Mediterranean</div><div class="s">Best season: May to October</div><p>Ancient cities, Greek islands, Italian and Spanish ports, and great food.</p></div>
-      <div class="reg"><div class="t"><span translate="no">🏔️</span> Northern Europe and Norwegian fjords</div><div class="s">Best season: May to September</div><p>Fjords, glaciers and Baltic capitals, with very long summer days.</p></div>
-      <div class="reg"><div class="t"><span translate="no">🐋</span> Alaska</div><div class="s">Best season: May to September</div><p>Glaciers, whales, bears and small towns surrounded by mountains.</p></div>
-      <div class="reg"><div class="t"><span translate="no">⛩️</span> Asia and Japan</div><div class="s">Best season: spring and autumn in Japan</div><p>Temples, modern cities and street food. The best months change from country to country.</p></div>
-      <div class="reg"><div class="t"><span translate="no">🐠</span> Australia and South Pacific</div><div class="s">Best season: November to March</div><p>Coral reefs, white beaches and Pacific islands such as Fiji and Tahiti.</p></div>
-      <div class="reg"><div class="t"><span translate="no">🐧</span> South America and Antarctica</div><div class="s">Best season: November to March</div><p>Patagonia, Cape Horn, Rio de Janeiro and expedition cruises to Antarctica.</p></div>
-      <div class="reg"><div class="t"><span translate="no">🌋</span> Hawaii</div><div class="s">Best season: all year</div><p>Volcanoes, beaches and a different island almost every day.</p></div>
-      <div class="reg"><div class="t"><span translate="no">🚢</span> River cruises</div><div class="s">Europe: spring to autumn. Nile: October to April</div><p>Small ships on the Rhine, the Danube, the Nile and the Mekong, with a new town almost every day.</p></div>
-      <div class="reg"><div class="t"><span translate="no">🌍</span> World cruises</div><div class="s">Most start in January</div><p>Several continents on one long voyage. Some cruise lines also sell shorter parts of the trip.</p></div>
+      <div class="reg"><div class="t"><img class="ri" src="img/icons/caribe.webp" alt="" width="52" height="52" loading="lazy"> Caribbean and Bahamas</div><div class="s">Best season: December to April</div><p>Beaches, coral reefs and many islands on one trip. The hurricane season runs from June to November.</p></div>
+      <div class="reg"><div class="t"><img class="ri" src="img/icons/mediterraneo.webp" alt="" width="52" height="52" loading="lazy"> Mediterranean</div><div class="s">Best season: May to October</div><p>Ancient cities, Greek islands, Italian and Spanish ports, and great food.</p></div>
+      <div class="reg"><div class="t"><img class="ri" src="img/icons/fiordos.webp" alt="" width="52" height="52" loading="lazy"> Northern Europe and Norwegian fjords</div><div class="s">Best season: May to September</div><p>Fjords, glaciers and Baltic capitals, with very long summer days.</p></div>
+      <div class="reg"><div class="t"><img class="ri" src="img/icons/alaska.webp" alt="" width="52" height="52" loading="lazy"> Alaska</div><div class="s">Best season: May to September</div><p>Glaciers, whales, bears and small towns surrounded by mountains.</p></div>
+      <div class="reg"><div class="t"><img class="ri" src="img/icons/asia.webp" alt="" width="52" height="52" loading="lazy"> Asia and Japan</div><div class="s">Best season: spring and autumn in Japan</div><p>Temples, modern cities and street food. The best months change from country to country.</p></div>
+      <div class="reg"><div class="t"><img class="ri" src="img/icons/pacifico.webp" alt="" width="52" height="52" loading="lazy"> Australia and South Pacific</div><div class="s">Best season: November to March</div><p>Coral reefs, white beaches and Pacific islands such as Fiji and Tahiti.</p></div>
+      <div class="reg"><div class="t"><img class="ri" src="img/icons/antartida.webp" alt="" width="52" height="52" loading="lazy"> South America and Antarctica</div><div class="s">Best season: November to March</div><p>Patagonia, Cape Horn, Rio de Janeiro and expedition cruises to Antarctica.</p></div>
+      <div class="reg"><div class="t"><img class="ri" src="img/icons/hawai.webp" alt="" width="52" height="52" loading="lazy"> Hawaii</div><div class="s">Best season: all year</div><p>Volcanoes, beaches and a different island almost every day.</p></div>
+      <div class="reg"><div class="t"><img class="ri" src="img/icons/mundo.webp" alt="" width="52" height="52" loading="lazy"> River cruises</div><div class="s">Europe: spring to autumn. Nile: October to April</div><p>Small ships on the Rhine, the Danube, the Nile and the Mekong, with a new town almost every day.</p></div>
+      <div class="reg"><div class="t"><img class="ri" src="img/icons/vuelta.webp" alt="" width="52" height="52" loading="lazy"> World cruises</div><div class="s">Most start in January</div><p>Several continents on one long voyage. Some cruise lines also sell shorter parts of the trip.</p></div>
     </div>
   </section>
 
@@ -244,9 +252,9 @@ footer small{display:block;opacity:.8;margin-top:10px}
     <h2>Cruise guides</h2>
     <p class="intro">Simple tips to plan your cruise with confidence.</p>
     <div class="ports"><h3>Port guides</h3>
-      <a class="portlink" href="port-miami.html">🌴 Miami <span>Bahamas and Caribbean</span></a>
-      <a class="portlink" href="port-barcelona.html">🏛️ Barcelona <span>Mediterranean</span></a>
-      <a class="portlink" href="port-singapore.html">🌆 Singapore <span>Southeast Asia</span></a>
+      <a class="portlink" href="port-miami.html"><img class="pli" src="img/icons/miami.webp" alt="" width="56" height="56" loading="lazy">Miami <span>Bahamas and Caribbean</span></a>
+      <a class="portlink" href="port-barcelona.html"><img class="pli" src="img/icons/barcelona.webp" alt="" width="56" height="56" loading="lazy">Barcelona <span>Mediterranean</span></a>
+      <a class="portlink" href="port-singapore.html"><img class="pli" src="img/icons/singapur.webp" alt="" width="56" height="56" loading="lazy">Singapore <span>Southeast Asia</span></a>
     </div>
     <details class="guide"><summary>Your first cruise: what to know</summary><ul>
       <li>Book early to get more cabin choices.</li>
