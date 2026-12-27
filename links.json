@@ -307,11 +307,11 @@
         {
           "id": "tr-alaska",
           "name": "TourRadar · Alaska",
-          "url": "https://www.tourradar.com/vi/state-alaska-ocean-cruise?utm_source=partner-traveller-1480567&utm_medium=ambassador&utm_campaign=halkyra-alaska",
-          "official": "https://www.tourradar.com/vi/state-alaska-ocean-cruise",
+          "url": "https://www.tourradar.com/v/state-alaska?utm_source=partner-traveller-1480567&utm_medium=ambassador&utm_campaign=halkyra-alaska",
+          "official": "https://www.tourradar.com/v/state-alaska",
           "affiliate": true,
           "enabled": true,
-          "desc": "Alaska cruises and cruise-and-land tours: glaciers, whales and the Inside Passage.",
+          "desc": "Alaska trips and cruises: glaciers, whales, Denali and the Inside Passage.",
           "zone": "alaska"
         },
         {
@@ -327,11 +327,11 @@
         {
           "id": "tr-greece",
           "name": "TourRadar · Greece, Italy and Spain",
-          "url": "https://www.tourradar.com/i/greece-italy-spain-ocean-cruise?utm_source=partner-traveller-1480567&utm_medium=ambassador&utm_campaign=halkyra-greece",
-          "official": "https://www.tourradar.com/i/greece-italy-spain-ocean-cruise",
+          "url": "https://www.tourradar.com/b/greece-italy-spain?utm_source=partner-traveller-1480567&utm_medium=ambassador&utm_campaign=halkyra-greece",
+          "official": "https://www.tourradar.com/b/greece-italy-spain",
           "affiliate": true,
           "enabled": true,
-          "desc": "Ocean cruises that visit Greece, Italy and Spain, from 11 to 28 days.",
+          "desc": "Tours and cruises in Greece, Italy and Spain, with prices and traveler reviews.",
           "zone": "med"
         },
         {
