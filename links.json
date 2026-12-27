@@ -285,6 +285,56 @@
           "zone": "europe"
         },
         {
+          "id": "tr-caribbean",
+          "name": "TourRadar · Caribbean",
+          "url": "https://www.tourradar.com/i/caribbean-ocean-cruise?utm_source=partner-traveller-1480567&utm_medium=ambassador&utm_campaign=halkyra-caribbean",
+          "official": "https://www.tourradar.com/i/caribbean-ocean-cruise",
+          "affiliate": true,
+          "enabled": true,
+          "desc": "Small-ship and yacht cruises around the Caribbean islands, with prices and traveler reviews.",
+          "zone": "caribbean"
+        },
+        {
+          "id": "tr-caribsail",
+          "name": "TourRadar · Caribbean sailing",
+          "url": "https://tourradar.com/i/caribbean-sailing?utm_source=partner-traveller-1480567&utm_medium=ambassador&utm_campaign=halkyra-caribsail",
+          "official": "https://tourradar.com/i/caribbean-sailing",
+          "affiliate": true,
+          "enabled": true,
+          "desc": "Sailing trips between Caribbean islands: beaches, snorkeling and quiet bays.",
+          "zone": "caribbean"
+        },
+        {
+          "id": "tr-alaska",
+          "name": "TourRadar · Alaska",
+          "url": "https://www.tourradar.com/vi/state-alaska-ocean-cruise?utm_source=partner-traveller-1480567&utm_medium=ambassador&utm_campaign=halkyra-alaska",
+          "official": "https://www.tourradar.com/vi/state-alaska-ocean-cruise",
+          "affiliate": true,
+          "enabled": true,
+          "desc": "Alaska cruises and cruise-and-land tours: glaciers, whales and the Inside Passage.",
+          "zone": "alaska"
+        },
+        {
+          "id": "tr-med",
+          "name": "TourRadar · Mediterranean",
+          "url": "https://tourradar.com/i/mediterranean-ocean-cruise?utm_source=partner-traveller-1480567&utm_medium=ambassador&utm_campaign=halkyra-med",
+          "official": "https://tourradar.com/i/mediterranean-ocean-cruise",
+          "affiliate": true,
+          "enabled": true,
+          "desc": "Mediterranean cruises: Croatia, Italy, Spain, the Canary Islands and more.",
+          "zone": "med"
+        },
+        {
+          "id": "tr-greece",
+          "name": "TourRadar · Greece, Italy and Spain",
+          "url": "https://www.tourradar.com/i/greece-italy-spain-ocean-cruise?utm_source=partner-traveller-1480567&utm_medium=ambassador&utm_campaign=halkyra-greece",
+          "official": "https://www.tourradar.com/i/greece-italy-spain-ocean-cruise",
+          "affiliate": true,
+          "enabled": true,
+          "desc": "Ocean cruises that visit Greece, Italy and Spain, from 11 to 28 days.",
+          "zone": "med"
+        },
+        {
           "id": "cruisedirect",
           "name": "CruiseDirect",
           "url": "https://www.cruisedirect.com/",
@@ -320,7 +370,7 @@
           "url": "https://expedia.com/affiliate/gxh3lAN",
           "official": "https://www.expedia.com/Cruises",
           "affiliate": true,
-          "enabled": true,
+          "enabled": false,
           "desc": "Search and compare cruises from many cruise lines.",
           "zone": "worldwide"
         }
