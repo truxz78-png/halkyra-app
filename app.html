@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="google" content="notranslate">
+<title>Halkyra: Cruise Guide – App for Android</title>
+<meta name="description" content="Halkyra is a free cruise guide app by DriftforgeDev. Compare cruises by region, read port guides and find shore excursions, port transfers and travel eSIMs.">
+<link rel="canonical" href="https://truxz78-png.github.io/halkyra-app/app.html">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<meta name="theme-color" content="#0a2a4a">
+<style>
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",Arial,sans-serif;color:#14263a;background:#f6f3ec;line-height:1.6}
+.bar{position:sticky;top:0;background:#0a2a4a;padding:12px 16px;z-index:5}
+.bar a{color:#fff;text-decoration:none;font-weight:700;font-size:16px}
+main{max-width:760px;margin:0 auto;padding:18px 20px 30px}
+h1{color:#0a2a4a;font-size:26px;margin:10px 0 4px}
+h2{color:#0b5fa5;font-size:18px;margin:26px 0 6px}
+.upd{color:#5b6b7c;font-size:14px;margin-top:0}
+.tr{background:#e6f6f9;border-left:4px solid #1fb5c9;border-radius:10px;padding:10px 14px;font-size:14px;margin:26px 0 10px}
+a{color:#0b5fa5}
+footer{background:#0a2a4a;color:#cfe3f5;padding:18px 20px 26px;font-size:14px}
+footer a{color:#fff;margin-right:14px}
+.back2{display:inline-block;margin-top:8px;font-weight:700}
+.tr-busy{display:none}
+.hero{text-align:center;padding:10px 0 6px}
+.hero img{width:112px;height:112px;border-radius:24px;box-shadow:0 6px 18px rgba(10,42,74,.25)}
+.tag{color:#5b6b7c;font-size:16px;margin:4px 0 16px}
+.gp{display:inline-flex;align-items:center;gap:8px;background:#0a2a4a;color:#fff!important;text-decoration:none;font-weight:700;padding:13px 22px;border-radius:12px;font-size:16px}
+.gp span.ar{color:#f5c45b}
+.web{display:inline-block;margin-top:12px;font-weight:700}
+ul.f li{margin:6px 0}
+.note{background:#fff;border:1px solid #e3e8ee;border-radius:12px;padding:12px 14px;font-size:14px;margin-top:22px}
+</style>
+</head>
+<body>
+<div class="bar"><a href="index.html" class="back">← Back to <span translate="no">Halkyra</span></a></div>
+<main>
+<div class="hero">
+<img src="img/icon-512.png" alt="Halkyra app icon" width="112" height="112">
+<h1><span translate="no">Halkyra</span>: Cruise Guide</h1>
+<p class="tag">A free guide to plan cruises around the world.</p>
+<a class="gp" href="https://play.google.com/store/apps/details?id=com.halkyra.cruises">Download on Google Play <span class="ar">↗</span></a><br>
+<a class="web" href="index.html">Open the web version</a>
+</div>
+<h2>What you can do with Halkyra</h2>
+<ul class="f">
+  <li>Browse cruises by region: Caribbean, Alaska, Mediterranean, Northern Europe, Asia, Egypt and the Nile, South America and Antarctica.</li>
+  <li>Compare cruise lines and cruise agencies in one place.</li>
+  <li>Read port guides for Miami, Barcelona and Singapore.</li>
+  <li>Find shore excursions, port transfers and luggage storage.</li>
+  <li>Get travel eSIMs and travel insurance before your trip.</li>
+  <li>Read the texts in the language of your phone.</li>
+</ul>
+<h2>How it works</h2>
+<p>Halkyra groups trusted travel partners by region and by need. When you tap a button, the website of that partner opens. You compare prices and book directly with the partner.</p>
+<h2>Free and simple</h2>
+<p>Halkyra is free. You do not need an account. Halkyra does not show ads.</p>
+<p class="note">Halkyra is not a travel agency. Halkyra does not sell trips. Halkyra does not take payments. Some links are affiliate links: the partner may pay us a small commission, at no extra cost to you.</p>
+<p>Read our <a href="privacy.html">Privacy Policy</a> and our <a href="terms.html">Terms of Service</a>. Contact: <a href="mailto:hpind77@gmail.com" translate="no">hpind77@gmail.com</a></p>
+<p class="tr">This page may be translated automatically. The English version is the official one.</p>
+<a href="index.html" class="back back2">← Back to <span translate="no">Halkyra</span></a>
+</main>
+<footer>
+  <a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="mailto:hpind77@gmail.com">Contact</a>
+</footer>
+<div class="tr-busy" id="trBusy"></div>
+<script>
+/* Back: return to the same place of the main page when possible */
+[].forEach.call(document.querySelectorAll('a.back'), function (a) {
+  a.addEventListener('click', function (e) {
+    if (document.referrer && document.referrer.indexOf(location.origin) === 0 && history.length > 1) { e.preventDefault(); history.back(); }
+  });
+});
+window.HK_READY = true;
+</script>
+<script src="i18n.js"></script>
+<script src="translate.js"></script>
+</body>
+</html>
