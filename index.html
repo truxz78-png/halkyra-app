@@ -430,5 +430,36 @@ if('serviceWorker' in navigator){ navigator.serviceWorker.register('sw.js').catc
 </script>
 <script src="i18n.js"></script>
 <script src="translate.js"></script>
+<script>/* hk-return-spot: back from a guide returns to the same place */
+(function () {
+  var KEY = 'hk_ret', timers = [];
+  function sameSite(a) {
+    var h = a.getAttribute('href') || '';
+    return /^[\w-]+\.html$/.test(h) && h !== 'index.html';
+  }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a || !sameSite(a)) return;
+    var list = document.querySelectorAll('a[href="' + a.getAttribute('href') + '"]');
+    var i = Array.prototype.indexOf.call(list, a);
+    try { sessionStorage.setItem(KEY, JSON.stringify({ h: a.getAttribute('href'), i: i })); } catch (x) {}
+  }, true);
+  function stop() { timers.forEach(clearTimeout); timers = []; }
+  function back() {
+    var d = null;
+    try { d = JSON.parse(sessionStorage.getItem(KEY) || 'null'); sessionStorage.removeItem(KEY); } catch (x) {}
+    if (!d) return;
+    function go() {
+      var list = document.querySelectorAll('a[href="' + d.h + '"]');
+      var el = list[d.i] || list[0];
+      if (el) el.scrollIntoView({ block: 'center' });
+    }
+    [0, 300, 900, 1600, 2500].forEach(function (t) { timers.push(setTimeout(go, t)); });
+    window.addEventListener('touchstart', stop, { once: true, passive: true });
+    window.addEventListener('wheel', stop, { once: true, passive: true });
+  }
+  window.addEventListener('pageshow', back);
+})();
+</script>
 </body>
 </html>
