@@ -373,6 +373,19 @@
           "enabled": false,
           "desc": "Search and compare cruises from many cruise lines.",
           "zone": "worldwide"
+        },
+        {
+          "id": "cruisereizen",
+          "name": "Cruisereizen.nl",
+          "url": "https://lt45.net/c/?si=10764&li=1477952&wi=466399&ws=halkyra-nl&dl=",
+          "official": "https://www.cruisereizen.nl/",
+          "affiliate": true,
+          "enabled": true,
+          "desc": "Dutch cruise specialist: ocean and river cruises, many from Rotterdam, Amsterdam and IJmuiden, with a personal cruise advisor.",
+          "zone": "worldwide",
+          "countries": [
+            "NL"
+          ]
         }
       ]
     },
