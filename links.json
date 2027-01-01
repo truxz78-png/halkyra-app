@@ -516,6 +516,15 @@
       "action": "act_sea",
       "partners": [
         {
+          "id": "sailarmada",
+          "name": "Sail Armada",
+          "url": "https://glp8.net/c/?si=22103&li=1935182&wi=466399&ws=halkyra-sailarmada",
+          "official": "https://charter.sailarmada.com/",
+          "affiliate": true,
+          "enabled": true,
+          "desc": "Sailing yacht and catamaran charters around the world, with or without a skipper: Croatia, Greece, Italy, Turkey, Spain, France and more."
+        },
+        {
           "id": "getmyboat",
           "name": "Getmyboat",
           "url": "https://www.getmyboat.com/",
