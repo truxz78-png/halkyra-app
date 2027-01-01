@@ -525,6 +525,15 @@
           "desc": "Sailing yacht and catamaran charters around the world, with or without a skipper: Croatia, Greece, Italy, Turkey, Spain, France and more."
         },
         {
+          "id": "capetan",
+          "name": "Capetan Club",
+          "url": "https://glp8.net/c/?si=22101&li=1935319&wi=466399&ws=halkyra-capetan",
+          "official": "https://capetan.club/en/",
+          "affiliate": true,
+          "enabled": true,
+          "desc": "Sailing courses with internationally recognized certificates, from beginner to skipper, plus yacht charters and sailing adventures."
+        },
+        {
           "id": "getmyboat",
           "name": "Getmyboat",
           "url": "https://www.getmyboat.com/",
